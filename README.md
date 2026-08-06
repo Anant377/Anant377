@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭I'm currently working on Personal AI System<br>🤝I'm looking for help with a 3D website<br>🌱I'm currently learning CoreML pipelines<br>💬Ask me about AI & Machine Learning<br>😎Fun fact I'm Just 18yo
+🔭I'm currently working on SARA AI<br>🤝I'm looking for help with contextual psychology and multimodal sensory inputs<br>🌱I'm currently learning CoreML pipelines<br>💬Ask me about AI & Machine Learning<br>😎Fun fact I'm Just 18yo
 
 
 ## 🌐 Socials:
